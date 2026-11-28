@@ -19,13 +19,13 @@ Style: TS,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:20.45,0:00:22.83,Default,,0,0,0,,Nobody uses this trail anymore, huh?
-Dialogue: 0,0:00:22.91,0:00:23.29,Default,,0,0,0,,Mm.
+Dialogue: 0,0:00:22.91,0:00:23.41,Default,,0,0,0,,Mm.
 Dialogue: 0,0:00:23.87,0:00:25.74,Default,,0,0,0,,Back in the day, firewood was scarce.
 Dialogue: 0,0:00:26.12,0:00:28.87,Default,,0,0,0,,We'd pick up every leaf that fell.
 Dialogue: 0,0:00:30.99,0:00:32.58,Default,,0,0,0,,Nobody picks them up now?
 Dialogue: 0,0:00:32.58,0:00:33.08,Default,,0,0,0,,Not anymore.
 Dialogue: 0,0:00:33.45,0:00:34.70,Default,,0,0,0,,Fewer people live here now.
-Dialogue: 0,0:00:34.83,0:00:36.37,Default,,0,0,0,,And most folks cook with gas now.
+Dialogue: 0,0:00:34.83,0:00:36.37,Default,,0,0,0,,And most folks cook with gas.
 Dialogue: 0,0:00:47.08,0:00:47.79,Default,,0,0,0,,What's this?
 Dialogue: 0,0:00:48.08,0:00:49.12,Default,,0,0,0,,It's a grave.
 Dialogue: 0,0:00:49.41,0:00:50.91,Default,,0,0,0,,You've never seen one, Xiaohei?
@@ -73,7 +73,7 @@ Dialogue: 0,0:02:33.99,0:02:34.79,Default,,0,0,0,,What friends?
 Dialogue: 0,0:02:35.08,0:02:36.16,Default,,0,0,0,,Sort of like...
 Dialogue: 0,0:02:36.41,0:02:37.99,Default,,0,0,0,,the parents of my kid's classmate.
 Dialogue: 0,0:02:38.20,0:02:39.08,Default,,0,0,0,,Ordinary humans.
-Dialogue: 0,0:02:39.45,0:02:39.79,Default,,0,0,0,,Mm.
+Dialogue: 0,0:02:39.45,0:02:39.95,Default,,0,0,0,,Mm.
 Dialogue: 0,0:02:41.66,0:02:42.29,Default,,0,0,0,,Easy.
 Dialogue: 0,0:02:42.37,0:02:43.49,Default,,0,0,0,,Just give them gold bars.
 Dialogue: 0,0:02:43.91,0:02:44.58,Default,,0,0,0,,Oh.
@@ -96,9 +96,9 @@ Dialogue: 0,0:03:10.37,0:03:11.58,Default,,0,0,0,,Then what should he give?
 Dialogue: 0,0:03:11.58,0:03:12.62,Default,,0,0,0,,How should I know?
 Dialogue: 0,0:03:12.62,0:03:13.12,Default,,0,0,0,,Tch.
 Dialogue: 0,0:03:15.95,0:03:16.49,Default,,0,0,0,,Oh, I know!
-Dialogue: 0,0:03:16.49,0:03:16.82,Default,,0,0,0,,{\i01}Let go!
+Dialogue: 0,0:03:16.49,0:03:17.02,Default,,0,150,0,,{\i01\an3}Let go!
+Dialogue: 0,0:03:16.82,0:03:19.32,Default,,200,0,0,,{\an1}Why not just ask some humans at the Guild?
 Dialogue: 0,0:03:19.32,0:03:20.08,Default,,0,0,0,,{\i01}Let go!
-Dialogue: 0,0:03:16.82,0:03:19.32,Default,,0,0,0,,Why not just ask some humans at the Guild?
 Dialogue: 0,0:03:20.54,0:03:21.12,Default,,0,0,0,,Good point.
 Dialogue: 0,0:03:22.37,0:03:23.12,Default,,0,0,0,,What mission?
 Dialogue: 0,0:03:24.24,0:03:25.04,Default,,0,0,0,,A question, huh?
@@ -152,7 +152,7 @@ Dialogue: 0,0:05:12.12,0:05:13.83,Default,,0,0,0,,This valley wasn't here before
 Dialogue: 0,0:05:14.04,0:05:15.54,Default,,0,0,0,,Could it be a newly opened area?
 Dialogue: 0,0:05:15.62,0:05:16.12,Default,,0,0,0,,Come on.
 Dialogue: 0,0:05:16.12,0:05:16.79,Default,,0,0,0,,Let's go see.
-Dialogue: 0,0:05:16.79,0:05:17.20,Default,,0,0,0,,Mm.
+Dialogue: 0,0:05:16.79,0:05:17.31,Default,,0,0,0,,Mm.
 Dialogue: 0,0:05:20.33,0:05:21.41,Default,,0,0,0,,Whoa...
 Dialogue: 0,0:05:22.45,0:05:24.04,Default,,0,0,0,,There's been a huge battle here.
 Dialogue: 0,0:05:25.33,0:05:26.74,Default,,0,0,0,,Bet it'll trigger a new storyline.
@@ -163,22 +163,22 @@ Dialogue: 0,0:05:52.16,0:05:52.95,Default,,0,0,0,,Dinner's ready!
 Dialogue: 0,0:05:53.29,0:05:53.91,Default,,0,0,0,,Coming!
 Dialogue: 0,0:05:58.49,0:05:59.54,Default,,0,0,0,,Another bowl, please!
 Dialogue: 0,0:06:39.99,0:06:41.70,Default,,0,0,0,,We've already dealt with all of it.
-Dialogue: 0,0:06:46.99,0:06:48.62,Default,,0,0,0,,You're fast, sure.
-Dialogue: 0,0:06:48.83,0:06:49.49,Default,,0,0,0,,But
-Dialogue: 0,0:06:49.70,0:06:51.79,Default,,0,0,0,,cameras these days can still catch you.
+Dialogue: 0,0:06:46.99,0:06:48.42,Default,,0,0,0,,You're fast, sure.
+Dialogue: 0,0:06:48.73,0:06:49.39,Default,,0,0,0,,But...
+Dialogue: 0,0:06:49.65,0:06:51.85,Default,,0,0,0,,cameras these days can still catch you.
 Dialogue: 0,0:06:52.24,0:06:54.87,Default,,0,0,0,,Especially when everyone's watching.
 Dialogue: 0,0:06:56.29,0:06:57.33,Default,,0,0,0,,I'm sorry.
 Dialogue: 0,0:06:57.79,0:06:58.91,Default,,0,0,0,,You did nothing wrong.
 Dialogue: 0,0:06:59.16,0:07:00.20,Default,,0,0,0,,Without you,
-Dialogue: 0,0:07:00.20,0:07:01.62,Default,,0,0,0,,none of us would've made it.
+Dialogue: 0,0:07:00.20,0:07:01.62,Default,,0,0,0,,none of them would've made it.
 Dialogue: 0,0:07:01.83,0:07:03.45,Default,,0,0,0,,Don't blame yourself.
 Dialogue: 0,0:07:06.66,0:07:08.83,Default,,0,0,0,,But you can't stay out there anymore.
 Dialogue: 0,0:07:09.20,0:07:09.99,Default,,0,0,0,,For a few days,
 Dialogue: 0,0:07:10.08,0:07:11.49,Default,,0,0,0,,we'll have someone go with you.
 Dialogue: 0,0:07:11.95,0:07:13.33,Default,,0,0,0,,Wrap things up here,
 Dialogue: 0,0:07:13.33,0:07:14.70,Default,,0,0,0,,and say goodbye to your friends.
-Dialogue: 0,0:07:15.08,0:07:16.16,Default,,0,0,0,,Just tell people
-Dialogue: 0,0:07:16.41,0:07:17.24,Default,,0,0,0,,you transferred.
+Dialogue: 0,0:07:15.08,0:07:16.16,Default,,0,0,0,,Just tell people...
+Dialogue: 0,0:07:16.41,0:07:17.31,Default,,0,0,0,,you're transferring.
 Dialogue: 0,0:07:18.37,0:07:18.87,Default,,0,0,0,,Mm.
 Dialogue: 0,0:07:19.24,0:07:20.24,Default,,0,0,0,,I understand.
 Dialogue: 0,0:07:20.87,0:07:22.45,Default,,0,0,0,,Sorry for causing everyone trouble.
@@ -196,7 +196,7 @@ Dialogue: 0,0:07:43.29,0:07:45.62,Default,,0,0,0,,I promised you I wouldn't use 
 Dialogue: 0,0:07:45.62,0:07:47.24,Default,,0,0,0,,but I broke that promise.
 Dialogue: 0,0:07:47.49,0:07:49.87,Default,,0,0,0,,This time, I really get it.
 Dialogue: 0,0:07:49.87,0:07:51.54,Default,,0,0,0,,Until I can handle things on my own,
-Dialogue: 0,0:07:51.70,0:07:53.62,Default,,0,0,0,,I won't ask to leave the Guild again.
+Dialogue: 0,0:07:51.70,0:07:53.62,Default,,0,0,0,,I won't ask to leave the Guild Hall again.
 Dialogue: 0,0:07:55.41,0:07:56.24,Default,,0,0,0,,Alright.
 Dialogue: 0,0:07:57.33,0:07:58.33,Default,,0,0,0,,I heard
 Dialogue: 0,0:07:58.58,0:08:01.41,Default,,0,0,0,,it was Xiaohei who helped\NLord Wuxian rescue me.
@@ -251,7 +251,7 @@ Dialogue: 0,0:11:10.74,0:11:11.70,Default,,0,0,0,,Then drink this.
 Dialogue: 0,0:11:17.99,0:11:19.45,Default,,0,0,0,,Aren't you coming tomorrow anyway?
 Dialogue: 0,0:11:19.45,0:11:20.87,Default,,0,0,0,,Tonight I came to see you.
 Dialogue: 0,0:11:21.08,0:11:22.49,Default,,0,0,0,,You can't be yourself by day.
-Dialogue: 0,0:01:23.27,0:01:26.10,TS,,0,0,0,,{\pos(1476.12,469.44)\c&H000000&\fade(1521,0)\bord16\fnImpact\3c&H5AB6A9&}A Wonderful Summer\NVacation Goes By So Quickly
+Dialogue: 0,0:01:23.27,0:01:26.10,TS,,0,0,0,,{\pos(1476.12,469.44)\c&H000000&\fad(1521,0)\bord16\fnImpact\3c&H5AB6A9&}A Wonderful Summer\NVacation Goes By So Quickly
 Dialogue: 0,0:01:26.81,0:01:26.90,TS,,0,0,0,,{\org(1900.6,686.4)\pos(1801.61,575.29)\bord100\fs52\c&H96B9AF&\fry9.30\frx-13.85\fax0.01\frz2.078\3c&HF3F0F5&\clip(m 1802.06 505.25 l 1772.02 563.48 1747.98 620.58 1707.42 574.37 1700.85 525.18 1770.14 518.4)}Yay~
 Dialogue: 0,0:01:26.90,0:01:26.98,TS,,0,0,0,,{\org(1900.6,686.4)\pos(1741.14,575.67)\fs52\bord100\c&H96B9AF&\fry9.30\frx-13.85\fax0.01\frz2.078\3c&HF3F0F5&\clip(m 1787.79 530.8 l 1766.76 576.63 1750.99 615.32 1704.41 601.79 1676.62 617.2 1640.19 606.3 1616.53 526.29 1716.43 516.52)}Yay~
 Dialogue: 0,0:01:26.98,0:01:28.90,TS,,0,0,0,,{\org(1900.6,686.4)\pos(1719.35,576.8)\fs52\bord100\c&H96B9AF&\fry9.30\frx-13.85\fax0.01\frz2.078\3c&HF3F0F5&\clip(m 1590.42 524.58 l 1692.16 517.46 1777.69 551.88 1769.17 571.05 1758.17 594.83 1699.25 604.06 1670.51 604.06 1649.57 618.61 1617.63 604.42 1589.13 578.53 1596.62 562.99)}Yay~
