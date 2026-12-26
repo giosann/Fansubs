@@ -75,7 +75,7 @@ Dialogue: 0,0:01:50.62,0:01:53.39,Default,,0,0,0,,No, we can play up to four peo
 Dialogue: 0,0:01:53.69,0:01:55.07,Default,,0,0,0,,You should play with us, Gen!
 Dialogue: 0,0:01:55.07,0:01:56.81,Default,,0,0,0,,Shanxin says it's a ton of fun.
 Dialogue: 0,0:01:56.99,0:01:58.21,Default,,0,0,0,,Oh? What's it called?
-Dialogue: 0,0:01:58.52,0:01:59.91,Default,,0,0,0,,All Living Beings.
+Dialogue: 0,0:01:58.52,0:01:59.91,Default,,0,0,0,,All Living Creatures.
 Dialogue: 0,0:01:59.91,0:02:00.96,Default,,0,0,0,,Oh, that?
 Dialogue: 0,0:02:01.80,0:02:02.81,Default,,0,0,0,,You've heard of it?
 Dialogue: 0,0:02:03.64,0:02:04.90,Default,,0,0,0,,I've seen it around.
@@ -97,13 +97,13 @@ Dialogue: 0,0:02:44.36,0:02:44.92,Default,,0,0,0,,Who are you?!
 Dialogue: 0,0:02:49.52,0:02:51.12,Default,,0,0,0,,You have to lie down to play this game.
 Dialogue: 0,0:02:51.43,0:02:53.86,Default,,0,0,0,,Just lie down and press this button on the side.
 Dialogue: 0,0:02:54.21,0:02:55.95,Default,,0,0,0,,I'll tell you the rest after we get in.
-Dialogue: 0,0:03:08.81,0:03:11.22,Default - Italic,,0,0,0,,Hello and welcome to\N"All Living Beings".
+Dialogue: 0,0:03:08.81,0:03:11.22,Default - Italic,,0,0,0,,Hello and welcome to\N"All Living Creatures".
 Dialogue: 0,0:03:12.02,0:03:14.25,Default - Italic,,0,0,0,,Please state your username.
 Dialogue: 0,0:03:15.00,0:03:15.93,Default,,0,0,0,,Xiaobai.
 Dialogue: 0,0:03:17.42,0:03:19.33,Default - Italic,,0,0,0,,Please select your character's race.
 Dialogue: 0,0:03:19.81,0:03:21.92,Default,,0,0,0,,Whoa, there are so many.
 Dialogue: 0,0:03:22.60,0:03:24.70,Default,,0,0,0,,Huh? Aren't these all animals?
-Dialogue: 0,0:03:25.02,0:03:27.92,Default - Italic,,0,0,0,,Yes, that is one of the features of "All Living Beings."
+Dialogue: 0,0:03:25.02,0:03:27.92,Default - Italic,,0,0,0,,Yes, that is one of the features of "All Living Creatures."
 Dialogue: 0,0:03:28.27,0:03:29.97,Default,,0,0,0,,Can I change it afterwards?
 Dialogue: 0,0:03:30.22,0:03:33.02,Default - Italic,,0,0,0,,Changes cannot be made unless the account is deleted.
 Dialogue: 0,0:03:34.90,0:03:37.82,Default,,0,0,0,,Well, I'll stick with being human, then.
@@ -118,7 +118,7 @@ Dialogue: 0,0:03:57.71,0:03:58.38,Default,,0,0,0,,Shanxin?!
 Dialogue: 0,0:03:59.00,0:04:00.84,Default - Italic,,0,0,0,,Would you like to set up a subsidiary account?
 Dialogue: 0,0:04:01.69,0:04:04.94,Default - Italic,,0,0,0,,This is a special option given to you\Nbased on your unique situation.
 Dialogue: 0,0:04:06.21,0:04:06.73,Default - Italic,,0,0,0,,Understood.
-Dialogue: 0,0:04:07.02,0:04:08.95,Default - Italic,,0,0,0,,Welcome to "All Living Beings".
+Dialogue: 0,0:04:07.02,0:04:08.95,Default - Italic,,0,0,0,,Welcome to "All Living Creatures".
 Dialogue: 0,0:04:09.13,0:04:11.58,Default - Italic,,0,0,0,,Please wait in the online lobby for the game to start.
 Dialogue: 0,0:04:13.53,0:04:14.18,Default,,0,0,0,,Gen!
 Dialogue: 0,0:04:14.61,0:04:15.58,Default,,0,0,0,,Oh! Xiaohei!
@@ -153,7 +153,7 @@ Dialogue: 0,0:05:15.32,0:05:17.09,Default,,0,0,0,,Is this really just a game?
 Dialogue: 0,0:05:17.63,0:05:20.64,Default,,0,0,0,,It's amazing. It just feels so real.
 Dialogue: 0,0:05:21.02,0:05:23.45,Default,,0,0,0,,Yeah, though they dull down the pain.
 Dialogue: 0,0:05:26.16,0:05:28.21,Default,,0,0,0,,How'd they do this?
-Dialogue: 0,0:05:29.30,0:05:31.32,Default,,0,0,0,,Welcome to "All Living Beings"!
+Dialogue: 0,0:05:29.30,0:05:31.32,Default,,0,0,0,,Welcome to "All Living Creatures"!
 Dialogue: 0,0:05:31.32,0:05:33.92,Default,,0,0,0,,I am M.T., your guide for this game.
 Dialogue: 0,0:05:33.92,0:05:36.71,Default,,0,0,0,,I shall now explain the basics of the game.
 Dialogue: 0,0:05:37.12,0:05:39.74,Default,,0,0,0,,This is a brand-new open-world game.
@@ -271,7 +271,7 @@ Dialogue: 0,0:11:48.83,0:11:53.84,AssaDrawWhite,,0,0,0,,{\p1}m 638.9 315.1 l 687
 Dialogue: 1,0:11:48.83,0:11:53.84,ShanxinMessage,,0,0,0,,{\org(1091.6,454.9)\pos(1075.3,454.9)\c&H6A8876&\frx1.93\fry1.15\frz-1.08\fax0.278\fscx98.25\fscy95.37}Are you sure you want to log out?
 Dialogue: 1,0:11:48.83,0:11:53.84,ShanxinMessage,,0,0,0,,{\org(1021.8,558.3)\pos(1005.5,558.3)\c&H6A8876&\frx1.93\fry1.15\frz-1.08\fax0.278\fscx98.25\fscy95.37\fs(50)\b1}*Your character will reappear at your current location.\NProceed with caution.
 Dialogue: 0,0:11:49.41,0:11:53.29,Default,,0,0,0,,It says you'll log back in at the same spot, so be careful.
-Dialogue: 0,0:11:55.01,0:11:59.55,Title_2,,0,0,0,,{\pos(490,535)\fad(1877,0)}All Living Beings in Game
+Dialogue: 0,0:11:55.01,0:11:59.55,Title_2,,0,0,0,,{\pos(490,535)\fad(1877,0)}All Living Creatures in Game
 Dialogue: 0,0:11:55.13,0:11:56.54,Default,,0,0,0,,Shanxin, are you okay?
 Dialogue: 0,0:11:56.67,0:11:59.09,Default,,0,0,0,,That was terrifying... Getting stomped to death is no joke...
 Dialogue: 0,0:11:59.92,0:12:01.76,Default,,0,0,0,,Did you guys get killed by the monster too?
@@ -319,7 +319,7 @@ Dialogue: 0,0:13:46.82,0:13:47.78,Default,,0,0,0,,What?!
 Dialogue: 0,0:13:48.00,0:13:51.54,Default,,0,0,0,,Every living being in this game is controlled by a player.
 Dialogue: 0,0:13:52.66,0:13:54.85,Default,,0,0,0,,So all those animals we saw earlier were players as well.
 Dialogue: 0,0:13:56.63,0:13:58.17,Default,,0,0,0,,That's so cool!
-Dialogue: 0,0:13:58.29,0:14:00.01,Default,,0,0,0,,No wonder it's called All Living Beings.
+Dialogue: 0,0:13:58.29,0:14:00.01,Default,,0,0,0,,No wonder it's called All Living Creatures.
 Dialogue: 0,0:14:00.79,0:14:04.84,Default,,0,0,0,,Oh, so choosing a race is a feature of our limited edition.
 Dialogue: 0,0:14:01.22,0:14:04.30,Default - Italic,,0,0,0,,{\an8}"Turned into a strange animal randomly"
 Dialogue: 0,0:14:04.43,0:14:06.93,Default - Italic,,0,0,0,,{\an8}"I am a pitcher plant"
