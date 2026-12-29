@@ -30,39 +30,39 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:18.98,0:00:19.55,Default,,0,0,0,,Quiet.
 Dialogue: 0,0:00:24.22,0:00:25.05,Default,,0,0,0,,This is the place...
 Dialogue: 0,0:01:09.03,0:01:10.59,Default,,0,0,0,,Look, we're here!
-Dialogue: 0,0:01:12.78,0:01:17.95,Title 1,,0,0,0,,{\pos(1650,500)\3c&HB7BEB7&}Yo!
+Dialogue: 0,0:01:12.78,0:01:17.93,Title 1,,0,0,0,,{\pos(1650,500)\3c&HB7BEB7&}Yo!
 Dialogue: 0,0:01:22.77,0:01:23.99,Default,,0,0,0,,Gen!
 Dialogue: 0,0:01:24.43,0:01:25.15,Default,,0,0,0,,Xiaobai!
 Dialogue: 0,0:01:27.96,0:01:28.72,Default,,0,0,0,,Sit!
 Dialogue: 0,0:01:31.19,0:01:32.17,Default,,0,0,0,,It's been a long time!
 Dialogue: 0,0:01:35.62,0:01:36.60,Default,,0,0,0,,Hello, Uncle, Auntie!
-Dialogue: 1,0:01:35.60,0:01:38.93,Dad,Dad,0,0,0,,{\pos(1470,520)\frz-5\frx0\fry-25\fs95}GUESS
-Dialogue: 1,0:01:35.60,0:01:38.93,Dad,,0,0,0,,{\pos(1500,605)\frz-10\frx-20\fry-20\fs85}WHO
-Dialogue: 0,0:01:35.60,0:01:38.93,BG_Dad_S1,,0,0,0,,{\p1}m 1334 445 l 1524 449 1524 544 1364 544{\p0}
-Dialogue: 0,0:01:35.60,0:01:38.93,BG_Dad_S1,,0,0,0,,{\p1}m 1524 349 l 1644 400 1638 495 1524 484{\p0}
-Dialogue: 0,0:01:35.60,0:01:38.93,BG_Dad_S1,,0,0,0,,{\p1}m 1428 266 l 1598 266 1598 420 1428 375{\p0}
+Dialogue: 1,0:01:35.62,0:01:38.91,Dad,Dad,0,0,0,,{\pos(1470,520)\frz-5\frx0\fry-25\fs95}GUESS
+Dialogue: 1,0:01:35.62,0:01:38.91,Dad,,0,0,0,,{\pos(1500,605)\frz-10\frx-20\fry-20\fs85}WHO
+Dialogue: 0,0:01:35.62,0:01:38.91,BG_Dad_S1,,0,0,0,,{\p1}m 1334 445 l 1524 449 1524 544 1364 544{\p0}
+Dialogue: 0,0:01:35.62,0:01:38.91,BG_Dad_S1,,0,0,0,,{\p1}m 1524 349 l 1644 400 1638 495 1524 484{\p0}
+Dialogue: 0,0:01:35.62,0:01:38.91,BG_Dad_S1,,0,0,0,,{\p1}m 1428 266 l 1598 266 1598 420 1428 375{\p0}
 Dialogue: 0,0:01:36.72,0:01:37.95,Default,,0,0,0,,Hi. Where's Grandpa?
-Dialogue: 0,0:01:37.95,0:01:38.93,Default,,0,0,0,,In the garden.
+Dialogue: 0,0:01:37.95,0:01:38.91,Default,,0,0,0,,In the garden.
 Dialogue: 0,0:01:39.24,0:01:40.12,Default,,0,0,0,,Grandpa!
 Dialogue: 0,0:01:41.08,0:01:42.75,Default,,0,0,0,,I missed you so much!
-Dialogue: 0,0:01:41.69,0:01:42.73,Default,,0,0,0,,{\an8}Ow, you're prickly!
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1260,500)\frz-35\frx0\fry0\fs90}Nice
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1220,550)\frz-35\frx0\fry0\fs90}To
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1410,595)\frz-30\frx0\fry0\fs90}See
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1370,660)\frz-30\frx0\fry0\fs90}You
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1230,750)\frz-15\frx0\fry0\fs80\fscy120}Dearest
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,Dad,0,0,0,,{\pos(1220,820)\frz-13\frx0\fry0\fs55\fscy120}Father-In-Law
-Dialogue: 1,0:01:42.73,0:01:44.69,Dad,,0,0,0,,{\pos(1200,900)\frz-10\frx0\fry0\fs27}Long time no see. How are you?
-Dialogue: 0,0:01:42.73,0:01:44.69,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1257.6 674 l 1244.4 669.2 1090 578.8 1112.4 546 1134 511.6 1168.4 478.8 1197.2 450.4 1217.6 434.8 1273.6 391.2 1295.2 377.6 1334 478.4 1348 504.4 1359.2 508 1321.6 553.6 1276.8 628{\p0}
-Dialogue: 0,0:01:42.73,0:01:44.69,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1371.4 517.9 l 1323 581.3 1273.1 665.4 1265.8 680 1323 695.8 1349.9 717.7 1381.4 743.8 1416.4 767.6 1424.8 753.4 1436.4 720 1470.9 640.9 1498.2 601.7{\p0}
-Dialogue: 0,0:01:42.73,0:01:44.69,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1084 588 l 1108 608 1122.1 602.7 1149.6 617.5 1160 634.1 1205.9 669.3 1217.8 672.3 1226.7 666.1 1241.2 677.6 1250.7 690.7 1268.2 710.5 1308.2 714.1 1334.5 736.6 1371.3 756.2 1382.2 763.9 1383.7 783.1 1379 852.7 1376.9 865.2 1356.2 883 1290.1 869.6 1220.7 845.9 1147.3 840.9 1053 841.2 1052.2 829.6 1058.7 824.9 1061.9 812.2 1062.5 797 1059.9 787 1061.6 776.3 1061.3 762.1 1056.9 749 1049.5 737.5 1038.2 729.5 1048.9 678.2{\p0}
-Dialogue: 0,0:01:42.73,0:01:44.69,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1055 840 l 1360 910 1360 950 1025 890{\p0}
+Dialogue: 0,0:01:41.69,0:01:42.75,Default,,0,0,0,,{\an8}Ow, you're prickly!
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1260,500)\frz-35\frx0\fry0\fs90}Nice
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1220,550)\frz-35\frx0\fry0\fs90}To
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1410,595)\frz-30\frx0\fry0\fs90}See
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1370,660)\frz-30\frx0\fry0\fs90}You
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1230,750)\frz-15\frx0\fry0\fs80\fscy120}Dearest
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,Dad,0,0,0,,{\pos(1220,820)\frz-13\frx0\fry0\fs55\fscy120}Father-In-Law
+Dialogue: 1,0:01:42.75,0:01:44.71,Dad,,0,0,0,,{\pos(1200,900)\frz-10\frx0\fry0\fs27}Long time no see. How are you?
+Dialogue: 0,0:01:42.75,0:01:44.71,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1257.6 674 l 1244.4 669.2 1090 578.8 1112.4 546 1134 511.6 1168.4 478.8 1197.2 450.4 1217.6 434.8 1273.6 391.2 1295.2 377.6 1334 478.4 1348 504.4 1359.2 508 1321.6 553.6 1276.8 628{\p0}
+Dialogue: 0,0:01:42.75,0:01:44.71,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1371.4 517.9 l 1323 581.3 1273.1 665.4 1265.8 680 1323 695.8 1349.9 717.7 1381.4 743.8 1416.4 767.6 1424.8 753.4 1436.4 720 1470.9 640.9 1498.2 601.7{\p0}
+Dialogue: 0,0:01:42.75,0:01:44.71,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1084 588 l 1108 608 1122.1 602.7 1149.6 617.5 1160 634.1 1205.9 669.3 1217.8 672.3 1226.7 666.1 1241.2 677.6 1250.7 690.7 1268.2 710.5 1308.2 714.1 1334.5 736.6 1371.3 756.2 1382.2 763.9 1383.7 783.1 1379 852.7 1376.9 865.2 1356.2 883 1290.1 869.6 1220.7 845.9 1147.3 840.9 1053 841.2 1052.2 829.6 1058.7 824.9 1061.9 812.2 1062.5 797 1059.9 787 1061.6 776.3 1061.3 762.1 1056.9 749 1049.5 737.5 1038.2 729.5 1048.9 678.2{\p0}
+Dialogue: 0,0:01:42.75,0:01:44.71,BG_Dad_S2,,0,0,0,,{\pos(0,0)\p1}m 1055 840 l 1360 910 1360 950 1025 890{\p0}
 Dialogue: 0,0:01:42.89,0:01:44.62,Default,,0,0,0,,Dad, thanks for taking care of Xiaobai.
-Dialogue: 1,0:01:44.69,0:01:56.37,Dad,,0,0,0,,{\pos(230,595)\frz-25\frx0\fry0\fs70}Forget It
-Dialogue: 1,0:01:44.69,0:01:56.37,Dad,,0,0,0,,{\pos(230,750)\frz-20\frx0\fry0\fs60}Just Ignore Me
-Dialogue: 0,0:01:44.69,0:01:56.37,BG_Dad_S3,,0,0,0,,{\p1}m 331.8 614.7 l 326.8 596.1 263.9 561.6 245.8 529.3 222.8 510.2 194.4 502.5 174.1 484.4 131.9 522.2 100.2 580.8 87.9 612.3 91.4 614.7 109.5 621.8 151.1 641 189.4 652.5 231 681 245.3 695.2 283.6 700.7{\p0}
-Dialogue: 0,0:01:44.69,0:01:56.37,BG_Dad_S3,,0,0,0,,{\pos(0,0)\p1}m 78.4 625 l 41.2 708.6 34.2 765.1 56.9 772.1 63.9 775.6 73.6 773 117.8 767.3 122.2 777.8 120 780.9 109.9 786.1 109.9 792.3 126.6 789.2 137.5 779.6 143.9 780 161.8 788.1 168.6 789.9 181.3 789.2 188.3 794.5 205.2 799.1 218.5 796 233.2 807.8 243.9 798.4 265.2 775.4 301.5 730.7 259.5 713.2 255.1 703.6 252.9 701.4 248.6 702.5 245.5 708.8 182.9 674.3 153.6 654{\p0}
-Dialogue: 0,0:01:44.69,0:01:56.37,BG_Dad_S3,,0,0,0,,{\pos(0,0)\c&E4EBE1&\p1}m 306 726.4 l 262.8 777.3 234.6 807.4 254.9 816.1 313.7 835.3 323.8 841 337 845.1 374.5 851.1 402.9 796.1 384.1 787.9 355.3 761.9 332 739.7{\p0}
+Dialogue: 1,0:01:44.71,0:01:56.39,Dad,,0,0,0,,{\pos(230,595)\frz-25\frx0\fry0\fs70}Forget It
+Dialogue: 1,0:01:44.71,0:01:56.39,Dad,,0,0,0,,{\pos(230,750)\frz-20\frx0\fry0\fs60}Just Ignore Me
+Dialogue: 0,0:01:44.71,0:01:56.39,BG_Dad_S3,,0,0,0,,{\p1}m 331.8 614.7 l 326.8 596.1 263.9 561.6 245.8 529.3 222.8 510.2 194.4 502.5 174.1 484.4 131.9 522.2 100.2 580.8 87.9 612.3 91.4 614.7 109.5 621.8 151.1 641 189.4 652.5 231 681 245.3 695.2 283.6 700.7{\p0}
+Dialogue: 0,0:01:44.71,0:01:56.39,BG_Dad_S3,,0,0,0,,{\pos(0,0)\p1}m 78.4 625 l 41.2 708.6 34.2 765.1 56.9 772.1 63.9 775.6 73.6 773 117.8 767.3 122.2 777.8 120 780.9 109.9 786.1 109.9 792.3 126.6 789.2 137.5 779.6 143.9 780 161.8 788.1 168.6 789.9 181.3 789.2 188.3 794.5 205.2 799.1 218.5 796 233.2 807.8 243.9 798.4 265.2 775.4 301.5 730.7 259.5 713.2 255.1 703.6 252.9 701.4 248.6 702.5 245.5 708.8 182.9 674.3 153.6 654{\p0}
+Dialogue: 0,0:01:44.71,0:01:56.39,BG_Dad_S3,,0,0,0,,{\pos(0,0)\c&E4EBE1&\p1}m 306 726.4 l 262.8 777.3 234.6 807.4 254.9 816.1 313.7 835.3 323.8 841 337 845.1 374.5 851.1 402.9 796.1 384.1 787.9 355.3 761.9 332 739.7{\p0}
 Dialogue: 0,0:01:44.77,0:01:46.93,Default,,0,0,0,,You're dressed like that for a trip?
 Dialogue: 0,0:01:46.93,0:01:48.39,Default,,0,0,0,,Yeah, why?
 Dialogue: 0,0:01:48.39,0:01:49.27,Default,,0,0,0,,Never mind.
@@ -83,7 +83,7 @@ Dialogue: 0,0:02:22.37,0:02:24.63,Default,,0,0,0,,So cute! What's this?
 Dialogue: 0,0:02:24.63,0:02:26.54,Default,,0,0,0,,It's a dumpling mouse. They're very rare.
 Dialogue: 0,0:02:28.49,0:02:29.77,Default,,0,0,0,,So cute!
 Dialogue: 0,0:02:29.77,0:02:30.86,Default,,0,0,0,,It really is.
-Dialogue: 0,0:02:31.58,0:02:32.82,Default,,0,0,0,,But...
+Dialogue: 0,0:02:31.58,0:02:32.84,Default,,0,0,0,,But...
 Dialogue: 0,0:02:32.91,0:02:34.52,Default,,0,0,0,,why do you have to keep it in a cage?
 Dialogue: 0,0:02:34.52,0:02:36.28,Default,,0,0,0,,Because dumpling mice eat anything.
 Dialogue: 0,0:02:36.28,0:02:38.52,Default,,0,0,0,,Anything but metal and living things.
@@ -111,7 +111,7 @@ Dialogue: 0,0:03:23.74,0:03:25.58,Default,,0,0,0,,Gen! Gen!
 Dialogue: 0,0:03:25.58,0:03:26.86,Default,,0,0,0,,The dumpling mouse got out!
 Dialogue: 0,0:03:25.96,0:03:26.86,Default,,0,0,0,,{\an8}What?!
 Dialogue: 0,0:03:26.86,0:03:27.76,Default,,0,0,0,,Where is it?
-Dialogue: 0,0:03:27.76,0:03:28.79,Default,,0,0,0,,Down the hole it dug...
+Dialogue: 0,0:03:27.76,0:03:28.77,Default,,0,0,0,,Down the hole it dug...
 Dialogue: 0,0:03:31.14,0:03:32.24,Default,,0,0,0,,That was fast...
 Dialogue: 0,0:03:33.29,0:03:34.51,Default,,0,0,0,,Time to build a new house.
 Dialogue: 0,0:03:37.04,0:03:38.08,Default,,0,0,0,,Xiaohei?
@@ -153,7 +153,7 @@ Dialogue: 0,0:05:57.25,0:05:58.51,Default,,0,0,0,,I don't want to hurt you.
 Dialogue: 0,0:06:00.08,0:06:02.14,Default,,0,0,0,,You won't hurt me either, right?
 Dialogue: 0,0:06:04.11,0:06:06.49,Default,,0,0,0,,Will you behave if I set you free?
 Dialogue: 0,0:06:11.97,0:06:14.26,Default,,0,0,0,,You little jerk!
-Dialogue: 0,0:06:17.13,0:06:21.42,Title 2,,0,0,0,,{\pos(1530,560)\fad(900,0)}Gen
+Dialogue: 0,0:06:17.13,0:06:21.40,Title 2,,0,0,0,,{\pos(1530,560)\fad(900,0)}Gen
 Dialogue: 0,0:06:22.63,0:06:24.34,Default,,0,0,0,,What happened to you?
 Dialogue: 0,0:06:24.34,0:06:25.67,Default,,0,0,0,,Nothing...
 Dialogue: 0,0:06:43.69,0:06:44.87,Default,,0,0,0,,Ninja frog!
@@ -203,7 +203,7 @@ Dialogue: 0,0:08:37.89,0:08:40.52,Default,,0,0,0,,Then let's see who catches mor
 Dialogue: 0,0:08:40.52,0:08:41.38,Default,,0,0,0,,Giving up already?!
 Dialogue: 0,0:08:41.38,0:08:42.19,Default,,0,0,0,,Shut up.
 Dialogue: 0,0:08:49.29,0:08:50.13,Default,,0,0,0,,What did you say?
-Dialogue: 0,0:08:50.32,0:08:51.96,Default,,0,0,0,,I'll be back!
+Dialogue: 0,0:08:50.30,0:08:51.96,Default,,0,0,0,,I'll be back!
 Dialogue: 0,0:08:55.22,0:08:58.49,Default,,0,0,0,,Why don't you just use your hands to catch the fish?
 Dialogue: 0,0:08:58.49,0:09:00.35,Default,,0,0,0,,I could, if I wanted to be bitten to death...
 Dialogue: 0,0:09:01.44,0:09:02.73,Default,,0,0,0,,I'm going for a swim.
@@ -212,7 +212,7 @@ Dialogue: 0,0:09:03.80,0:09:04.76,Default,,0,0,0,,I know!
 Dialogue: 0,0:09:08.52,0:09:10.38,Default,,0,0,0,,Xiaohei, don't you want to be friends?
 Dialogue: 0,0:09:10.94,0:09:11.78,Default - Italic,,0,0,0,,Where's the real Gen?
 Dialogue: 0,0:09:11.78,0:09:12.84,Default,,0,0,0,,It's me.
-Dialogue: 0,0:09:13.25,0:09:14.09,Default - Italic,,0,0,0,,Liar. Did you kill him?
+Dialogue: 0,0:09:13.25,0:09:14.07,Default - Italic,,0,0,0,,Liar. Did you kill him?
 Dialogue: 0,0:09:14.29,0:09:17.93,Default,,0,0,0,,If you still don't believe me,\NI can show you a certain place to prove it.
 Dialogue: 0,0:09:17.93,0:09:19.78,Default,,0,0,0,,I want to get to know you.
 Dialogue: 0,0:09:20.81,0:09:21.87,Default - Italic,,0,0,0,,I'm not afraid of you.
@@ -265,14 +265,14 @@ Dialogue: 0,0:12:32.85,0:12:33.44,Default,,0,0,0,,He ate it!
 Dialogue: 0,0:12:34.38,0:12:36.10,Default,,0,0,0,,I-I-Is this okay?
 Dialogue: 0,0:12:36.10,0:12:37.35,Default,,0,0,0,,He'll be fine.
 Dialogue: 0,0:12:37.52,0:12:38.45,Default,,0,0,0,,His color changed!
-Dialogue: 0,0:12:38.45,0:12:39.47,Default,,0,0,0,,We're back!
+Dialogue: 0,0:12:38.45,0:12:39.49,Default,,0,0,0,,We're back!
 Dialogue: 0,0:12:39.69,0:12:40.49,Default,,0,0,0,,'Sup, Gen.
 Dialogue: 0,0:12:40.70,0:12:41.84,Default,,0,0,0,,Hi, Shanxin.
 Dialogue: 0,0:12:43.07,0:12:44.85,Default,,0,0,0,,Xiaohei, Huangshou missed you!
 Dialogue: 0,0:12:46.50,0:12:47.78,Default,,0,0,0,,A touching reunion...
 Dialogue: 0,0:12:52.83,0:12:54.45,Default,,0,0,0,,Gen, you just got a whole lot funnier.
 Dialogue: 0,0:12:59.20,0:13:02.02,Default,,0,0,0,,So, he can only be let out when Xiaohei's around?
-Dialogue: 0,0:13:02.02,0:13:04.57,Default,,0,0,0,,Yeah, Xiaohei is Bidiu's natural enemy.
+Dialogue: 0,0:13:02.02,0:13:04.55,Default,,0,0,0,,Yeah, Xiaohei is Bidiu's natural enemy.
 Dialogue: 0,0:13:06.62,0:13:08.27,Default,,0,0,0,,And Huang is Xiaohei's archenemy.
 Dialogue: 0,0:13:09.03,0:13:10.95,Default - Italic,,0,0,0,,So even you have one...
 Dialogue: 0,0:13:20.60,0:13:21.36,Default,,0,0,0,,Eggplant!
@@ -359,14 +359,14 @@ Dialogue: 0,0:17:06.58,0:17:07.34,Default,,0,0,0,,Yes.
 Dialogue: 0,0:17:07.34,0:17:08.09,Default,,0,0,0,,Bidiu!
 Dialogue: 0,0:17:10.30,0:17:11.27,Default,,0,0,0,,Bidiu!
 Dialogue: 0,0:17:11.27,0:17:12.53,Default,,0,0,0,,He'll wake up soon.
-Dialogue: 0,0:17:12.53,0:17:13.66,Default,,0,0,0,,What happened to him?
-Dialogue: 0,0:17:13.66,0:17:16.31,Default,,0,0,0,,This is what happens if he eats metal or a living thing.
+Dialogue: 0,0:17:12.53,0:17:13.68,Default,,0,0,0,,What happened to him?
+Dialogue: 0,0:17:13.68,0:17:16.31,Default,,0,0,0,,This is what happens if he eats metal or a living thing.
 Dialogue: 0,0:17:16.31,0:17:18.39,Default,,0,0,0,,It's one reason I didn't want you to keep him.
 Dialogue: 0,0:17:18.84,0:17:20.36,Default,,0,0,0,,We must take him back to the forest.
 Dialogue: 0,0:17:21.16,0:17:22.02,Default,,0,0,0,,No...
 Dialogue: 0,0:17:22.30,0:17:24.48,Default,,0,0,0,,Everything was fine until now...
 Dialogue: 0,0:17:24.48,0:17:26.08,Default,,0,0,0,,We just have to be more careful...
-Dialogue: 0,0:17:26.71,0:17:29.49,Default,,0,0,0,,The transformation shortens his lifespan.
+Dialogue: 0,0:17:26.69,0:17:29.49,Default,,0,0,0,,The transformation shortens his lifespan.
 Dialogue: 0,0:17:29.89,0:17:31.68,Default,,0,0,0,,And it's dangerous for both of you.
 Dialogue: 0,0:17:44.53,0:17:46.20,Default,,0,0,0,,Let's take him back...
 Dialogue: 0,0:18:24.51,0:18:26.96,Default,,0,0,0,,Huangshou is clinging to Xiaohei more and more.
